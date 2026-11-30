@@ -5,22 +5,13 @@
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E2D47" stroke-width="1"
         stroke-opacity="0.32" />
     </pattern>
-
-    <!-- Altera Deck 4-Color Spectrum Gradient -->
-    <linearGradient id="deck-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06B6D4" />
-      <stop offset="33%" stop-color="#10B981" />
-      <stop offset="66%" stop-color="#F59E0B" />
-      <stop offset="100%" stop-color="#F97316" />
-    </linearGradient>
   </defs>
 
   <!-- Workbench Canvas -->
   <rect width="840" height="380" fill="#0A101D" />
   <rect width="840" height="380" fill="url(#structural-grid)" />
 
-  <!-- Outer Frame & Architectural Side Rails -->
-  <rect x="0.5" y="0.5" width="839" height="379" stroke="#1E2D47" />
+  <!-- Architectural Side Rails -->
   <line x1="28" y1="0" x2="28" y2="380" stroke="#1E2D47" />
   <line x1="812" y1="0" x2="812" y2="380" stroke="#1E2D47" />
 
@@ -30,29 +21,18 @@
   <line x1="28" y1="0" x2="28" y2="56" stroke="#1E2D47" />
   <line x1="812" y1="0" x2="812" y2="56" stroke="#1E2D47" />
 
-  <!-- Header Logo Mark (Altera Deck SVG) -->
-  <g transform="translate(48, 16) scale(0.75)">
-    <g stroke-width="1" stroke-linecap="square" fill="none">
-      <path d="M 2 6 V 2 H 6" stroke="#06B6D4" />
-      <path d="M 26 2 H 30 V 6" stroke="#F59E0B" />
-      <path d="M 2 26 V 30 H 6" stroke="#F97316" />
-      <path d="M 30 26 V 30 H 26" stroke="#10B981" />
-    </g>
-    <path fill="#F8FAFC" fill-rule="evenodd" d="M 16 5 L 26 21 H 6 Z M 16 11 L 20 18 H 12 Z" />
-    <rect x="6" y="23" width="20" height="4" fill="url(#deck-gradient)" />
-  </g>
-
   <!-- Header Brand Wordmark -->
-  <text x="80" y="34" fill="#F8FAFC" font-family="Outfit, ui-sans-serif, system-ui, sans-serif"
+  <circle cx="60" cy="28" r="4" fill="#06B6D4" />
+  <text x="74" y="34" fill="#F8FAFC" font-family="Outfit, ui-sans-serif, system-ui, sans-serif"
     font-size="16" font-weight="700" letter-spacing="-0.3"> altera<tspan fill="#06B6D4">.deck</tspan>
   </text>
 
   <!-- Chromatic Deck Spectrum Tuner Dots -->
-  <rect x="768" y="20" width="32" height="16" fill="#121B2D" stroke="#1E2D47" />
-  <rect x="772" y="25" width="4" height="6" fill="#06B6D4" />
-  <rect x="778" y="25" width="4" height="6" fill="#F59E0B" opacity="0.55" />
-  <rect x="784" y="25" width="4" height="6" fill="#10B981" opacity="0.55" />
-  <rect x="790" y="25" width="4" height="6" fill="#F0562E" opacity="0.55" />
+  <rect x="748" y="19" width="48" height="18" fill="#121B2D" stroke="#1E2D47" />
+  <rect x="754" y="25" width="6" height="6" fill="#06B6D4" />
+  <rect x="764" y="25" width="6" height="6" fill="#F59E0B" opacity="0.55" />
+  <rect x="774" y="25" width="6" height="6" fill="#10B981" opacity="0.55" />
+  <rect x="784" y="25" width="6" height="6" fill="#F0562E" opacity="0.55" />
 
   <!-- Hero Section: Structural Metadata Eyebrow -->
   <line x1="56" y1="104" x2="96" y2="104" stroke="#1E2D47" />
