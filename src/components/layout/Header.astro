@@ -1,22 +1,23 @@
 ---
 // src/components/layout/Header.astro
 import DeckSpectrumTuner from './DeckSpectrumTuner.astro';
+import { withBase } from '../../utils/url';
 
 const navLinks = [
-  { label: 'About', href: '/#about' },
-  { label: 'Experience', href: '/#experience' },
-  { label: 'Skills', href: '/#skills' },
-  { label: 'Projects', href: '/#projects' },
-  { label: 'Products', href: '/products' }
+  { label: 'About', href: withBase('/#about') },
+  { label: 'Experience', href: withBase('/#experience') },
+  { label: 'Skills', href: withBase('/#skills') },
+  { label: 'Projects', href: withBase('/#projects') },
+  { label: 'Products', href: withBase('/products') }
 ];
 ---
 
 <header class="fixed top-0 left-0 w-full z-50 bg-workbench-bg border-b border-workbench-border h-16">
   <div class="max-w-7xl mx-auto px-6 h-full flex items-center justify-between border-l border-r border-workbench-border">
-    
+
     <!-- Logo / Identity -->
-    <a href="/" class="flex items-center gap-2.5 group">
-      <img src="/altera-logo.svg" alt="Altera Deck" class="w-6 h-6 select-none shrink-0" width="24" height="24" />
+    <a href={withBase('/')} class="flex items-center gap-2.5 group">
+      <img src={withBase('/altera-logo.svg')} alt="Altera Deck" class="w-6 h-6 select-none shrink-0" width="24" height="24" />
       <span class="font-display font-bold text-lg tracking-tight text-workbench-text lowercase">
         altera<span class="text-workbench-accent">.deck</span>
       </span>
@@ -29,8 +30,8 @@ const navLinks = [
         <ul class="flex items-center h-full">
           {navLinks.map((link) => (
             <li class="h-full border-l border-workbench-border last:border-r">
-              <a 
-                href={link.href} 
+              <a
+                href={link.href}
                 class="h-full flex items-center px-3.5 lg:px-5 font-mono text-xs uppercase tracking-widest text-workbench-muted hover:text-workbench-accent hover:bg-workbench-surface transition-colors duration-200 ease-out"
               >
                 {link.label}
@@ -48,7 +49,7 @@ const navLinks = [
         <span class="font-mono text-xs uppercase tracking-widest">Menu</span>
       </button>
     </div>
-    
+
   </div>
 
   <!-- Mobile Menu Dropdown -->
@@ -57,8 +58,8 @@ const navLinks = [
       <ul class="flex flex-col w-full mt-4">
         {navLinks.map((link) => (
           <li class="w-full border-b border-workbench-border last:border-b-0">
-            <a 
-              href={link.href} 
+            <a
+              href={link.href}
               class="mobile-link block w-full py-5 px-2 font-mono text-base uppercase tracking-widest text-workbench-muted hover:text-workbench-accent hover:bg-workbench-surface transition-colors duration-200 ease-out"
             >
               {link.label}

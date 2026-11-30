@@ -1,9 +1,10 @@
 ---
 // src/components/layout/HeroSection.astro
 import Button from '../ui/Button.astro';
+import { withBase } from '../../utils/url';
 ---
 <section class="relative w-full max-w-7xl mx-auto px-6 pt-16 pb-24 md:pt-32 md:pb-32 flex flex-col items-start justify-center border-l border-r border-workbench-border min-h-[80vh]">
-  
+
   <!-- Structural Metadata Eyebrow -->
   <div class="flex items-center gap-4 mb-8">
     <div class="h-px w-12 bg-workbench-border"></div>
@@ -27,21 +28,21 @@ import Button from '../ui/Button.astro';
   <div class="flex flex-col items-start gap-8">
     <!-- Primary Actions -->
     <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 w-full sm:w-auto">
-      <Button href="/products" variant="primary" class="w-full sm:w-auto">
+      <Button href={withBase('/products')} variant="primary" class="w-full sm:w-auto">
         Explore Products
       </Button>
-      <Button href="/cv.pdf" variant="outline" class="w-full sm:w-auto" target="_blank" rel="noopener noreferrer">
+      <Button href={withBase('/cv.pdf')} variant="outline" class="w-full sm:w-auto" target="_blank" rel="noopener noreferrer">
         Download CV
       </Button>
     </div>
-    
+
     <!-- Secondary Actions (Socials) -->
     <div class="flex flex-wrap items-center gap-3 border-t border-workbench-border pt-6 w-full sm:w-auto">
       <span class="font-mono text-xs uppercase tracking-widest text-workbench-muted mr-1 w-full sm:w-auto mb-2 sm:mb-0">// Connect:</span>
-      
-      <a 
-        href="https://github.com/alterashy" 
-        target="_blank" 
+
+      <a
+        href="https://github.com/alterashy"
+        target="_blank"
         rel="noopener noreferrer"
         class="group inline-flex items-center gap-2 px-3 py-1.5 bg-workbench-surface/40 hover:bg-workbench-surface border border-workbench-border hover:border-workbench-accent text-workbench-text hover:text-workbench-accent transition-colors duration-200 ease-out font-mono text-xs uppercase tracking-wider"
       >
@@ -51,9 +52,9 @@ import Button from '../ui/Button.astro';
         <span>GitHub</span>
       </a>
 
-      <a 
-        href="https://www.linkedin.com/in/syifamaulaya" 
-        target="_blank" 
+      <a
+        href="https://www.linkedin.com/in/syifamaulaya"
+        target="_blank"
         rel="noopener noreferrer"
         class="group inline-flex items-center gap-2 px-3 py-1.5 bg-workbench-surface/40 hover:bg-workbench-surface border border-workbench-border hover:border-workbench-accent text-workbench-text hover:text-workbench-accent transition-colors duration-200 ease-out font-mono text-xs uppercase tracking-wider"
       >
@@ -63,7 +64,7 @@ import Button from '../ui/Button.astro';
         <span>LinkedIn</span>
       </a>
 
-      <a 
+      <a
         href="mailto:maulayasyifa.mail@gmail.com"
         class="group inline-flex items-center gap-2 px-3 py-1.5 bg-workbench-surface/40 hover:bg-workbench-surface border border-workbench-border hover:border-workbench-accent text-workbench-text hover:text-workbench-accent transition-colors duration-200 ease-out font-mono text-xs uppercase tracking-wider"
       >
@@ -75,13 +76,13 @@ import Button from '../ui/Button.astro';
       </a>
     </div>
   </div>
-  
+
   <!-- Decorative Technical Elements -->
   <div class="absolute bottom-12 right-6 hidden md:flex items-end gap-2 text-workbench-muted opacity-50">
     <div class="w-2 h-2 bg-workbench-accent"></div>
     <span class="font-mono text-xs uppercase tracking-widest">SYS.RDY</span>
   </div>
-  
+
   <!-- Subtle Grid Extension Overlay specific to Hero -->
   <div class="absolute inset-0 border-b border-workbench-border pointer-events-none -z-10"></div>
 </section>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272a" stroke-width="0.75" stroke-opacity="0.55" />
+    </pattern>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Surface -->
+  <rect width="840" height="300" rx="12" fill="#09090b" />
+  <rect width="840" height="300" rx="12" fill="url(#grid)" />
+  <rect width="840" height="300" rx="12" fill="url(#accentGlow)" />
+  <rect x="0.5" y="0.5" width="839" height="299" rx="11.5" stroke="#27272a" />
+
+  <!-- Top Bar -->
+  <line x1="0" y1="48" x2="840" y2="48" stroke="#27272a" />
+  <circle cx="24" cy="24" r="5" fill="#06b6d4" />
+  <text x="40" y="29" fill="#fafafa" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">
+    altera<tspan fill="#06b6d4">.deck</tspan>
+  </text>
+
+  <!-- Status Pill -->
+  <rect x="650" y="13" width="166" height="22" rx="4" fill="#18181b" stroke="#27272a" />
+  <circle cx="664" cy="24" r="3.5" fill="#10b981" />
+  <text x="675" y="28" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1">
+    SYSTEMS NOMINAL
+  </text>
+
+  <!-- Eyebrow -->
+  <line x1="40" y1="84" x2="72" y2="84" stroke="#3f3f46" />
+  <text x="84" y="88" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5">
+    // ALTERA.DECK // DIGITAL WORKBENCH
+  </text>
+
+  <!-- Headline -->
+  <text x="40" y="136" fill="#fafafa" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">
+    Architecting systems.
+  </text>
+  <text x="40" y="176" fill="#06b6d4" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">
+    Crafting experiences.
+  </text>
+
+  <!-- Bio -->
+  <text x="40" y="214" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14">
+    Syifa Maulaya — Full Stack Engineer turning complex logic into fast, reliable software.
+  </text>
+
+  <!-- CTA Button -->
+  <rect x="40" y="236" width="212" height="38" rx="4" fill="#06b6d4" />
+  <text x="146" y="260" text-anchor="middle" fill="#09090b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1">
+    OPEN PERSONAL PAGE →
+  </text>
+
+  <!-- Secondary Tag -->
+  <rect x="268" y="236" width="224" height="38" rx="4" fill="#18181b" stroke="#27272a" />
+  <text x="284" y="260" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+    www.alteradeck.my.id
+  </text>
+</svg>

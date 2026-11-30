@@ -1,7 +1,8 @@
 ---
-import '../styles/global.css';
-import Header from '../components/layout/Header.astro';
-import Footer from '../components/layout/Footer.astro';
+import Footer from "../components/layout/Footer.astro";
+import Header from "../components/layout/Header.astro";
+import "../styles/global.css";
+import { withBase } from "../utils/url";
 
 interface Props {
   title: string;
@@ -9,10 +10,10 @@ interface Props {
   image?: string;
 }
 
-const { 
-  title, 
+const {
+  title,
   description = "A personal portfolio and product landing page.",
-  image = "/og-image.png"
+  image = "/og-image.png",
 } = Astro.props;
 ---
 
@@ -21,13 +22,16 @@ const {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/altera-logo.svg" />
+    <link rel="icon" type="image/svg+xml" href={withBase("/altera-logo.svg")} />
     <meta name="generator" content={Astro.generator} />
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- SEO Meta Tags -->
     <title>{title}</title>
@@ -48,14 +52,21 @@ const {
 
     <!-- Pre-hydration Theme Initializer (Anti-FOUC) -->
     <script is:inline>
-      (function() {
+      (function () {
         try {
-          const saved = localStorage.getItem('altera_deck_theme') || localStorage.getItem('altera_deck_mode');
+          const saved =
+            localStorage.getItem("altera_deck_theme") ||
+            localStorage.getItem("altera_deck_mode");
           if (saved) {
-            const normalized = saved === 'acid' ? 'emerald' : saved === 'forge' ? 'orange' : saved;
-            document.documentElement.setAttribute('data-deck', normalized);
+            const normalized =
+              saved === "acid"
+                ? "emerald"
+                : saved === "forge"
+                  ? "orange"
+                  : saved;
+            document.documentElement.setAttribute("data-deck", normalized);
           } else {
-            document.documentElement.setAttribute('data-deck', 'cyan');
+            document.documentElement.setAttribute("data-deck", "cyan");
           }
         } catch (e) {}
       })();
@@ -64,7 +75,7 @@ const {
   <body class="relative min-h-screen">
     <!-- Signature Background Element -->
     <div class="grid-overlay bg-structural-grid"></div>
-    
+
     <div class="relative z-10 flex flex-col min-h-screen pt-16">
       <Header />
       <slot />
